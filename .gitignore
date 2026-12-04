@@ -1,0 +1,19 @@
+# User-supplied data & assets (DO NOT COMMIT)
+Resources/files/
+dataset.db
+default90.png
+user_freq.db
+tt_settings.ini
+
+# Build outputs & packages
+dist/
+build/
+*.app/
+*.zip
+*.dmg
+
+# macOS & Xcode artifacts
+.DS_Store
+*.xcuserstate
+.swiftpm/
+.build/
